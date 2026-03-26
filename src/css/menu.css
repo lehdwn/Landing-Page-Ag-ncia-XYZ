@@ -1,0 +1,113 @@
+.header nav ul {
+    display: flex;
+}
+
+.header nav ul li a {
+    font-size: 2rem;
+    font-weight: 500;
+    padding: 10px 30px;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.header nav ul li a:hover {
+    color: #ffffff;
+    background-color: coral;
+}
+
+/* MENU RESPONSIVO */
+
+.header .menu { /* escondendo o menu hamburguer para só aparecer em telas menores que 900px */
+    display: none;
+    width: 60px;
+    height: 60px;
+    align-self: flex-end; /* para alinhar o menu hamburguer no canto direito do header */
+}
+
+.header nav label{
+    display: flex;
+    flex-direction: column; /* para empilhar os spans do menu hamburguer */
+}
+
+.header .hamburguer{
+    background-color: #000;
+    position: relative; /* para posicionar os pseudo-elementos em relação a ele */
+    display: block; /* como definimos altura/largura precisamos para aparecer o span */
+    width: 30px;
+    height: 2px;
+    top: 29px;
+    left: 15px;
+    transition: 0.5s ease-in-out;
+}
+
+.header .hamburguer::before,
+.header .hamburguer::after{
+    content: ""; /* para criar os pseudo-elementos */
+    background-color: #000;
+    display: block; /* para aparecer os pseudo-elementos */
+    position: absolute; /* para posicionar os pseudo-elementos em relação ao span */
+    width: 100%; /* para ocupar toda a largura/altura do span */
+    height: 100%;
+    transition: 0.2s ease-in-out;
+}
+
+.header .hamburguer::before{
+    top: -10px;
+}
+
+.header .hamburguer::after{
+    bottom: -10px;
+}
+
+.header input{
+    display: none; /* para esconder o checkbox */
+}
+
+/* ANIMAÇÕES DE ABERTURA E FECHAMENTO */
+
+.header input:checked ~ label .hamburguer{ 
+    transform: rotate(45deg); /* para rotacionar o span quando o checkbox estiver marcado */
+}
+
+.header input:checked ~ label .hamburguer::before{
+    transform: rotate(90deg); top: 0; /* para rotacionar o pseudo-elemento antes e posicioná-lo no meio do span */
+}
+
+.header input:checked ~ label .hamburguer::after{
+    transform: rotate(90deg);bottom: 0; /* quando rotaciona vai ficar em baixo do after, então para posicioná-lo no meio do span */
+}
+
+@media (max-width: 900px){
+    .header .menu{
+        display: block; /* para mostrar o menu hamburguer em telas menores que 900px */
+    }
+
+    .header nav ul{
+        display: none; /* para esconder o menu normal em telas menores que 900px */
+    }
+
+    /* Para mostrar o menu quando o checkbox estiver marcado */
+
+    .header input:checked ~ ul{
+        display: block;
+    }
+
+    .header nav{
+        position: absolute; 
+        top: 8px;
+        right: 20px;
+        z-index: 1; /* para garantir que o menu fique acima de outros elementos */
+    }
+
+    .header nav ul{
+        width: 200px;
+        background-color: #fff;
+        padding: 20px;
+    }
+
+    .header nav ul li a{
+        text-align: center;
+        padding: 20px;
+        display: block; /* para funcionar as alterações */
+    }
+}

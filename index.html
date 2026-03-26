@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência XYZ</title>
+
+    <link rel="stylesheet" href="./src/css/reset.css">
+    <link rel="stylesheet" href="./src/css/variables.css">
+    <link rel="stylesheet" href="./src/css/style.css">
+    <link rel="stylesheet" href="./src/css/menu.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./src/css/font-awesome.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-container">
+            <a href="/">
+                <h1 class="logo">Agência XYZ</h1>
+            </a>
+
+
+            <nav>
+                <!-- Menu hamburguer 
+         
+                    Serve pra trabalhar o click do menu hamburguer, que é basicamente um input tipo checkbox, onde quando o usuário clicar no menu, o checkbox vai ser marcado, e a partir disso, usando CSS, a gente pode mostrar ou esconder e animar o menu de navegação.
+                    
+                    -->
+                <input type="checkbox" id="menu-hamburguer" />
+
+                <label for="menu-hamburguer">
+                    <div class="menu">
+                        <span class="hamburguer"></span>
+                    </div>
+                </label>
+
+
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <!-- colocar o ID da seção no href pra quando clicar no link ir direto pra seção -->
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h2>We make cool things</h2>
+    </section>
+
+    <section class="about">
+        <div class="item">
+            <h3>Title</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab perspiciatis, cumque eos facere ad magni nihil reiciendis recusandae ea magnam, illo modi consequuntur autem possimus tenetur accusantium eum. Dolores, totam.</p>
+            <a href="" class="btn-know-more">Saiba mais</a>
+        </div>
+        <div class="image right"></div>
+         <div class="image left"></div>
+              <div class="item">
+            <h3>Title</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab perspiciatis, cumque eos facere ad magni nihil reiciendis recusandae ea magnam, illo modi consequuntur autem possimus tenetur accusantium eum. Dolores, totam.</p>
+            <a href="" class="btn-know-more">Saiba mais</a>
+        </div>
+    </section>
+
+    <section class="services">
+
+    </section>
+
+    <section class="projects">
+
+    </section>
+
+    <footer class="footer">
+
+    </footer>
+</body>
+
+</html>
