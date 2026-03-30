@@ -27,10 +27,10 @@ O objetivo foi praticar a construção de layouts modernos e responsivos utiliza
 ## 📸 Preview
 
 ### 💻 Desktop
-![Preview Desktop](../images/preview-desktop.png)
+![Preview Desktop](./src/images/preview-desktop.png)
 
 ### 📱 Mobile
-![Preview Mobile](./images/preview-mobile.png)
+![Preview Mobile](./src/images/preview-mobile.png)
 ---
 
 ## 📂 Estrutura do projeto
@@ -61,8 +61,7 @@ Durante o desenvolvimento deste projeto, pratiquei:
 1. Clone o repositório:
 
 ```
-git clone https://github.com/seu-usuario/seu-repositorio.git
-
+git clone https://github.com/lehdwn/Landing-Page-Ag-ncia-XYZ.git
 ```
 
 2. Abra o arquivo `index.html` no navegador
